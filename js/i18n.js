@@ -9,6 +9,7 @@
 const IT = {
   'nav.about':        'Chi siamo',
   'nav.services':     'Servizi',
+  'nav.reviews':      'Recensioni',
   'nav.contact':      'Contattaci',
 
   'hero.eyebrow':     'Fotografia di matrimonio',
@@ -50,6 +51,11 @@ const IT = {
   'faq.a3':           'Il giorno del matrimonio può essere frenetico e vorrete passare più tempo possibile con i vostri cari. Per questo offriamo anche sessioni after-wedding: un servizio fotografico rilassato con i vostri abiti da sposi, senza i tempi stretti del grande giorno.',
   'faq.q4':           'Possiamo condividere con voi idee e ispirazioni prima del matrimonio?',
   'faq.a4':           'Assolutamente sì! Amiamo Pinterest, quindi saremmo felicissimi di vedere tutte le vostre idee, moodboard e ispirazioni… condividetele con noi! Ci piace conoscere la vostra visione e trovare il modo di realizzarla, mantenendo il nostro stile creativo.',
+
+  'rev.title':        'Recensioni',
+  'rev.1':            '&ldquo;Abbiamo creduto in voi fin dall’inizio, e se c’è una cosa di cui siamo davvero orgogliosi del nostro matrimonio è avervi scelto per raccontarlo. Se potessimo tornare indietro e rifare tutto, sceglieremmo voi ogni singola volta. Amiamo profondamente quello che fate e non sappiamo davvero in quale altro modo ringraziarvi.&rdquo;',
+  'rev.2':            '&ldquo;Sinceramente, è tutto più che bellissimo. Sono così felice di aver trovato la vostra pagina. Spero siate orgogliosi di voi stessi: siete meravigliosi in quello che fate.&rdquo;',
+  'rev.3':            '&ldquo;Avete reso questi momenti così speciali e unici per noi. Ci siamo sentiti a nostro agio con voi fin dal primo istante. Siete stati gentilissimi, professionali e, soprattutto, incredibilmente talentuosi. Le foto sono stupende e hanno superato ogni nostra aspettativa. Grazie ancora per il vostro meraviglioso lavoro!&rdquo;',
 
   'contact.eyebrow':  'Iniziamo',
   'contact.title':    'Raccontateci<br><em>la vostra storia</em>',
