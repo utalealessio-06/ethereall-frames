@@ -13,7 +13,7 @@ const IT = {
   'nav.reviews':      'Recensioni',
   'nav.contact':      'Contattaci',
 
-  'hero.eyebrow':     'Fotografia di matrimonio',
+  'hero.eyebrow':     'Foto &amp; video di matrimonio',
   'hero.title':       'Il vostro matrimonio<br><em>merita di durare.</em>',
   'hero.sub':         'Matrimoni &middot; Elopement &middot; Engagement',
   'hero.cta':         'Guarda la galleria',
