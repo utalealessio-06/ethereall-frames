@@ -418,6 +418,22 @@ p  { font-family: var(--sans); font-weight: 300; line-height: 1.78; color: var(-
 .gallery-item:hover .gallery-item__label { opacity: 1; transform: translateY(0); }
 
 
+/* Divider band between gallery and about */
+.band {
+  display: flex; align-items: center; justify-content: center; gap: 1.4rem;
+  height: 4.5rem;
+  background: var(--cream);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.band__line { width: 72px; height: 1px; background: var(--accent); opacity: 0.55; }
+.band__mark {
+  width: 7px; height: 7px;
+  border: 1px solid var(--accent);
+  transform: rotate(45deg);
+}
+
+
 /* ════════════════════════════════
    ABOUT
    ════════════════════════════════ */
