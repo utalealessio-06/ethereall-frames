@@ -60,6 +60,18 @@ lbClose.addEventListener('click', closeLb);
 lbPrev.addEventListener('click', () => navigate(-1));
 lbNext.addEventListener('click', () => navigate(1));
 lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+
+/* Swipe su mobile: sinistra/destra cambia foto, giù chiude */
+let tx = 0, ty = 0;
+lb.addEventListener('touchstart', e => {
+  tx = e.touches[0].clientX; ty = e.touches[0].clientY;
+}, { passive: true });
+lb.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - tx;
+  const dy = e.changedTouches[0].clientY - ty;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) navigate(dx < 0 ? 1 : -1);
+  else if (dy > 80 && Math.abs(dy) > Math.abs(dx)) closeLb();
+}, { passive: true });
 document.addEventListener('keydown', e => {
   if (!lb.classList.contains('open')) return;
   if (e.key === 'Escape') closeLb();
@@ -70,9 +82,26 @@ document.addEventListener('keydown', e => {
 /* ── Contact form ── */
 const form = document.getElementById('contactForm');
 if (form) {
+  const ok  = document.getElementById('formSuccess');
+  const err = document.getElementById('formError');
   form.addEventListener('submit', e => {
     e.preventDefault();
-    document.getElementById('formSuccess').classList.add('show');
-    form.reset();
+    if (!form.reportValidity()) return;
+    const btn = form.querySelector('button[type="submit"]');
+    ok.classList.remove('show'); err.classList.remove('show');
+    btn.disabled = true;
+    // Netlify Forms: i messaggi arrivano nella dashboard Netlify (e via email se attivata)
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(new FormData(form)).toString(),
+    })
+      .then(res => {
+        if (!res.ok) throw new Error(res.status);
+        ok.classList.add('show');
+        form.reset();
+      })
+      .catch(() => err.classList.add('show'))
+      .finally(() => { btn.disabled = false; });
   });
 }

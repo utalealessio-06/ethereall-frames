@@ -8,9 +8,8 @@
   <meta property="og:title" content="Ethereall Frames — Wedding Photography">
   <meta property="og:description" content="Wedding, elopement and engagement photography by Matteo &amp; Letizia.">
   <meta property="og:image" content="images/ml-ireland-couple.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -78,40 +77,40 @@
     </div>
     <div class="gallery">
       <figure class="gallery-item" data-src="images/ml-ireland-couple.jpg" data-alt="Couple on the cliffs of Northern Ireland">
-        <img src="images/ml-ireland-couple.jpg" alt="Couple on the cliffs of Northern Ireland" loading="lazy">
-      </figure>
-      <figure class="gallery-item" data-src="images/ml-ireland-hands.jpg" data-alt="Hands intertwined on the cliffs">
-        <img src="images/ml-ireland-hands.jpg" alt="Hands intertwined on the cliffs" loading="lazy">
-      </figure>
-      <figure class="gallery-item" data-src="images/ml-mountains-spin.jpg" data-alt="Elopement among mountain flowers in the Dolomites">
-        <img src="images/ml-mountains-spin.jpg" alt="Elopement among mountain flowers in the Dolomites" loading="lazy">
-      </figure>
-      <figure class="gallery-item" data-src="images/ml-couple-close.jpg" data-alt="Close-up of the couple">
-        <img src="images/ml-couple-close.jpg" alt="Close-up of the couple" loading="lazy">
-      </figure>
-      <figure class="gallery-item" data-src="images/ml-dress-window.jpg" data-alt="Getting ready — the dress by the window">
-        <img src="images/ml-dress-window.jpg" alt="Getting ready — the dress by the window" loading="lazy">
-      </figure>
-      <figure class="gallery-item" data-src="images/ml-highland-sunset.jpg" data-alt="Couple at sunset in the highlands">
-        <img src="images/ml-highland-sunset.jpg" alt="Couple at sunset in the highlands" loading="lazy">
+        <img src="images/ml-ireland-couple.jpg" srcset="images/sm/ml-ireland-couple.jpg 1000w, images/ml-ireland-couple.jpg 1333w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Couple on the cliffs of Northern Ireland" loading="lazy">
       </figure>
       <figure class="gallery-item" data-src="images/ml-vows.jpg" data-alt="Exchanging vows in the mountains">
-        <img src="images/ml-vows.jpg" alt="Exchanging vows in the mountains" loading="lazy">
-      </figure>
-      <figure class="gallery-item" data-src="images/ml-bride-veil.jpg" data-alt="Bride with veil">
-        <img src="images/ml-bride-veil.jpg" alt="Bride with veil" loading="lazy">
+        <img src="images/ml-vows.jpg" srcset="images/sm/ml-vows.jpg 1000w, images/ml-vows.jpg 1333w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Exchanging vows in the mountains" loading="lazy">
       </figure>
       <figure class="gallery-item" data-src="images/ml-hands-dress.jpg" data-alt="Detail of the dress and hands">
-        <img src="images/ml-hands-dress.jpg" alt="Detail of the dress and hands" loading="lazy">
+        <img src="images/ml-hands-dress.jpg" srcset="images/sm/ml-hands-dress.jpg 1000w, images/ml-hands-dress.jpg 1487w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Detail of the dress and hands" loading="lazy">
+      </figure>
+      <figure class="gallery-item" data-src="images/ml-mountains-spin.jpg" data-alt="Elopement among mountain flowers in the Dolomites">
+        <img src="images/ml-mountains-spin.jpg" srcset="images/sm/ml-mountains-spin.jpg 1000w, images/ml-mountains-spin.jpg 1333w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Elopement among mountain flowers in the Dolomites" loading="lazy">
       </figure>
       <figure class="gallery-item" data-src="images/ml-aerial.jpg" data-alt="Aerial drone view of the countryside">
-        <img src="images/ml-aerial.jpg" alt="Aerial drone view of the countryside" loading="lazy">
+        <img src="images/ml-aerial.jpg" srcset="images/sm/ml-aerial.jpg 1000w, images/ml-aerial.jpg 1500w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Aerial drone view of the countryside" loading="lazy">
       </figure>
-      <figure class="gallery-item" data-src="images/ml-rings.jpg" data-alt="Wedding rings">
-        <img src="images/ml-rings.jpg" alt="Wedding rings" loading="lazy">
+      <figure class="gallery-item" data-src="images/ml-couple-close.jpg" data-alt="Close-up of the couple">
+        <img src="images/ml-couple-close.jpg" srcset="images/sm/ml-couple-close.jpg 1000w, images/ml-couple-close.jpg 1333w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Close-up of the couple" loading="lazy">
+      </figure>
+      <figure class="gallery-item" data-src="images/ml-ireland-hands.jpg" data-alt="Hands intertwined on the cliffs">
+        <img src="images/ml-ireland-hands.jpg" srcset="images/sm/ml-ireland-hands.jpg 1000w, images/ml-ireland-hands.jpg 1333w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Hands intertwined on the cliffs" loading="lazy">
+      </figure>
+      <figure class="gallery-item" data-src="images/ml-bride-veil.jpg" data-alt="Bride with veil">
+        <img src="images/ml-bride-veil.jpg" srcset="images/sm/ml-bride-veil.jpg 1000w, images/ml-bride-veil.jpg 1333w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Bride with veil" loading="lazy">
+      </figure>
+      <figure class="gallery-item" data-src="images/ml-dress-window.jpg" data-alt="Getting ready — the dress by the window">
+        <img src="images/ml-dress-window.jpg" srcset="images/sm/ml-dress-window.jpg 1000w, images/ml-dress-window.jpg 1333w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Getting ready — the dress by the window" loading="lazy">
+      </figure>
+      <figure class="gallery-item gallery-item--crop" data-src="images/ml-rings.jpg" data-alt="Wedding rings">
+        <img src="images/ml-rings.jpg" srcset="images/sm/ml-rings.jpg 1000w, images/ml-rings.jpg 2000w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Wedding rings" loading="lazy">
+      </figure>
+      <figure class="gallery-item" data-src="images/ml-highland-sunset.jpg" data-alt="Couple at sunset in the highlands">
+        <img src="images/ml-highland-sunset.jpg" srcset="images/sm/ml-highland-sunset.jpg 1000w, images/ml-highland-sunset.jpg 1333w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Couple at sunset in the highlands" loading="lazy">
       </figure>
       <figure class="gallery-item" data-src="images/ml-details.jpg" data-alt="Details — shoes and invitation">
-        <img src="images/ml-details.jpg" alt="Details — shoes and invitation" loading="lazy">
+        <img src="images/ml-details.jpg" srcset="images/sm/ml-details.jpg 1000w, images/ml-details.jpg 1333w" sizes="(max-width: 1100px) 50vw, 33vw" alt="Details — shoes and invitation" loading="lazy">
       </figure>
     </div>
   </section>
@@ -129,7 +128,7 @@
 
       <div class="about__photo gallery-item"
            data-src="images/ml-colosseo-bw.jpg" data-alt="M & L — Colosseum, Rome">
-        <img src="images/ml-colosseo-bw.jpg" alt="M & L at the Colosseum in Rome" style="object-position: center 75%;">
+        <img src="images/ml-colosseo-bw.jpg" srcset="images/sm/ml-colosseo-bw.jpg 1000w, images/ml-colosseo-bw.jpg 1330w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" alt="M & L at the Colosseum in Rome" style="object-position: center 75%;">
         <div class="gallery-item__label" data-i18n="about.label">Colosseum · Rome</div>
       </div>
 
@@ -241,7 +240,9 @@
       <h2 class="contact__title" data-i18n="contact.title">Tell us<br><em>your story</em></h2>
       <p class="contact__sub" data-i18n="contact.sub">Share your date and location — we'll reply within 24 hours.</p>
 
-      <form class="contact__form" id="contactForm" novalidate>
+      <form class="contact__form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="contact">
+        <p class="form-hp" hidden><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="form-row">
           <div class="form-group">
             <input type="text" name="name" placeholder="Your name" data-i18n-placeholder="form.name" required autocomplete="name">
@@ -270,8 +271,10 @@
         <div class="form-group">
           <textarea name="message" placeholder="Tell us your story..." data-i18n-placeholder="form.message" rows="4"></textarea>
         </div>
+        <p class="form-consent" data-i18n="form.consent">By sending this form you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
         <button type="submit" class="btn btn--accent" data-i18n="form.send">Send message</button>
         <p class="form-success" id="formSuccess" aria-live="polite" data-i18n="form.success">Thank you! We'll get back to you within 24 hours.</p>
+        <p class="form-error" id="formError" aria-live="polite" data-i18n="form.error">Something went wrong. Please write to us on Instagram.</p>
       </form>
 
       <div class="contact__ig">
@@ -302,7 +305,7 @@
         <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
         <a href="#contact" data-i18n="footer.contact">Contact</a>
       </nav>
-      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 Ethereall Frames &middot; All rights reserved</p>
+      <p class="footer__copy"><span data-i18n="footer.copy">&copy; 2026 Ethereall Frames &middot; All rights reserved</span> &middot; <a href="privacy.html" class="footer__legal">Privacy Policy</a></p>
     </div>
   </footer>
 

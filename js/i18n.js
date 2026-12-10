@@ -69,6 +69,8 @@ const IT = {
   'form.message':     'Raccontateci la vostra storia...',
   'form.send':        'Invia messaggio',
   'form.success':     'Grazie! Vi rispondiamo entro 24 ore.',
+  'form.error':       'Qualcosa è andato storto. Scriveteci su Instagram.',
+  'form.consent':     'Inviando il modulo accettate la nostra <a href="privacy.html">Privacy Policy</a>.',
 
   'footer.contact':   'Contatti',
   'footer.copy':      '&copy; 2026 Ethereall Frames &middot; Tutti i diritti riservati',
