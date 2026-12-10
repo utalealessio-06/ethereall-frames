@@ -7,6 +7,7 @@
    and restored from the original English when switching back. */
 
 const IT = {
+  'nav.gallery':      'Galleria',
   'nav.about':        'Chi siamo',
   'nav.services':     'Servizi',
   'nav.reviews':      'Recensioni',
