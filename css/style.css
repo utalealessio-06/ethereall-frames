@@ -372,7 +372,7 @@ p  { font-family: var(--sans); font-weight: 300; line-height: 1.78; color: var(-
 /* ════════════════════════════════
    PORTFOLIO
    ════════════════════════════════ */
-.portfolio { background: var(--off-white); padding: 6rem 0 4px; }
+.portfolio { background: var(--off-white); padding: 6rem 0 6rem; }
 
 .portfolio__header { text-align: center; padding: 0 1.5rem 3.5rem; }
 .portfolio__title {

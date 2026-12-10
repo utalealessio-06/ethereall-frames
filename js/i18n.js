@@ -39,9 +39,9 @@ const IT = {
   's1.desc':          'Tutta la vostra giornata, dai preparativi all’ultimo ballo — raccontata in modo naturale.',
   's1.tag':           'Giornata intera &middot; Cerimonia e ricevimento',
   's2.desc':          'Solo voi due e un luogo che amate. Intimo, semplice, indimenticabile.',
-  's2.tag':           'Da 4h &middot; Location a scelta',
+  's2.tag':           '3h &middot; Location a scelta',
   's3.desc':          'Proposte, fidanzamenti e anniversari — la vostra storia prima del grande giorno.',
-  's3.tag':           'Da 2h &middot; Outdoor / Indoor',
+  's3.tag':           '1h &middot; Outdoor / Indoor',
 
   'faq.title':        'Domande frequenti',
   'faq.q1':           'E se non sappiamo come metterci in posa?',
