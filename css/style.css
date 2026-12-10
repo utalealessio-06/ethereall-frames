@@ -198,6 +198,23 @@ p  { font-family: var(--sans); font-weight: 300; line-height: 1.78; color: var(-
   color: #fff !important;
 }
 
+/* Language toggle (IT / EN) */
+.nav__links { margin-left: auto; }
+.nav__lang {
+  margin-left: 2.2rem;
+  font-family: var(--sans);
+  font-size: 0.72rem; font-weight: 500;
+  letter-spacing: 0.16em;
+  color: rgba(255,255,255,0.75);
+  padding: 0.55rem 0.2rem 0.25rem; line-height: 1.5; /* optically aligns with the nav links */
+  border-bottom: 1px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+.nav__lang:hover { color: #fff; border-bottom-color: currentColor; }
+.nav--scrolled .nav__lang { color: var(--text-muted); }
+.nav--scrolled .nav__lang:hover { color: var(--accent); }
+.nav__lang:focus-visible { outline: 1px solid currentColor; outline-offset: 3px; }
+
 .nav__burger {
   display: none;
   flex-direction: column;
@@ -710,7 +727,8 @@ p  { font-family: var(--sans); font-weight: 300; line-height: 1.78; color: var(-
   .nav { padding: 1.2rem 1.5rem; }
   .nav--scrolled { padding: 0.9rem 1.5rem; }
   .nav__links { display: none; }
-  .nav__burger { display: flex; }
+  .nav__burger { display: flex; margin-left: 1.4rem; }
+  .nav__lang { margin-left: auto; }
   .hero__content { padding: 0 1.5rem 5rem; }
   .hero__scroll { right: 1.5rem; }
   .portfolio { padding-top: 4.5rem; }
@@ -730,3 +748,9 @@ p  { font-family: var(--sans); font-weight: 300; line-height: 1.78; color: var(-
 @media (max-width: 480px) {
   .gallery { column-count: 1; }
 }
+
+/* Mobile menu open: nav sits on the white overlay, so use dark ink */
+.nav--open .nav__logo-script,
+.nav--open .nav__lang { color: var(--deep); }
+.nav--open .nav__logo-sub { color: var(--text-muted); }
+.nav--open .nav__burger span { background: var(--deep); }

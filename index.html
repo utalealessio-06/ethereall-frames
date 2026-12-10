@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ethereall Frames — Fine Art Wedding Photography</title>
-  <meta name="description" content="Fine art wedding, elopement and engagement photography. Authentic, natural-light storytelling of your love story.">
-  <meta property="og:title" content="Ethereall Frames — Fine Art Wedding Photography">
-  <meta property="og:description" content="Your wedding deserves more than a simple memory. Fine art wedding, elopement and engagement photography.">
+  <title>Ethereall Frames — Wedding Photography</title>
+  <meta name="description" content="Wedding, elopement and engagement photography by Matteo &amp; Letizia. Natural, authentic, full of emotion.">
+  <meta property="og:title" content="Ethereall Frames — Wedding Photography">
+  <meta property="og:description" content="Wedding, elopement and engagement photography by Matteo &amp; Letizia.">
   <meta property="og:image" content="images/ml-ireland-couple.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,11 +23,12 @@
     </a>
     <ul class="nav__links">
       <li><a href="#portfolio">Portfolio</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#services" data-i18n="nav.services">Services</a></li>
       <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact" class="nav__cta">Contact us</a></li>
+      <li><a href="#contact" class="nav__cta" data-i18n="nav.contact">Contact us</a></li>
     </ul>
+    <button class="nav__lang" id="langToggle" type="button" lang="it" aria-label="Leggi il sito in italiano">IT</button>
     <button class="nav__burger" id="navBurger" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
@@ -36,10 +37,10 @@
   <!-- Mobile menu -->
   <div class="nav__mobile" id="mobileMenu" role="dialog" aria-label="Navigation menu">
     <a href="#portfolio">Portfolio</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
+    <a href="#about" data-i18n="nav.about">About</a>
+    <a href="#services" data-i18n="nav.services">Services</a>
     <a href="#faq">FAQ</a>
-    <a href="#contact">Contact us</a>
+    <a href="#contact" data-i18n="nav.contact">Contact us</a>
   </div>
 
   <!-- ═══ HERO ═══ -->
@@ -47,13 +48,12 @@
     <img src="images/ml-ireland-couple.jpg" alt="Bride and groom on the cliffs of Ireland" class="hero__img" fetchpriority="high" style="object-position: center 40%;">
     <div class="hero__veil"></div>
     <div class="hero__content">
-      <p class="hero__eyebrow">Fine Art Wedding Photography</p>
-      <h1 class="hero__title">Your wedding<br><em>deserves to last.</em></h1>
-      <p class="hero__sub">Weddings &middot; Elopements &middot; Engagements</p>
-      <a href="#portfolio" class="btn btn--ghost">View the gallery</a>
+      <h1 class="hero__title" data-i18n="hero.title">Your wedding<br><em>deserves to last.</em></h1>
+      <p class="hero__sub" data-i18n="hero.sub">Weddings &middot; Elopements &middot; Engagements</p>
+      <a href="#portfolio" class="btn btn--ghost" data-i18n="hero.cta">View the gallery</a>
     </div>
     <div class="hero__scroll" aria-hidden="true">
-      <span>Scroll</span>
+      <span data-i18n="hero.scroll">Scroll</span>
       <div class="hero__scroll-line"></div>
     </div>
   </section>
@@ -62,15 +62,9 @@
   <section class="intro">
     <div class="intro__inner fade-up">
       <div class="rule"></div>
-      <span class="eyebrow">Our belief</span>
-      <h2 class="intro__heading">
-        We don't photograph ceremonies.<br>
-        We tell the moments that happen<br>
-        <em>while you forget you're being photographed.</em>
-      </h2>
-      <p class="intro__body">
-        Every shared glance, every unguarded gesture, every second of silence between the two of you — these are the details that build a life together. Ethereall Frames captures what posed photos cannot: love in its truest form, in the most extraordinary places in the world.
-      </p>
+      <span class="eyebrow" data-i18n="intro.eyebrow">Our belief</span>
+      <h2 class="intro__heading" data-i18n="intro.heading">We don't stage moments.<br><em>We let them happen.</em></h2>
+      <p class="intro__body" data-i18n="intro.body">Shared glances, unguarded gestures, quiet seconds between the two of you — the details that make your story yours.</p>
       <div class="rule"></div>
     </div>
   </section>
@@ -79,7 +73,7 @@
   <section class="portfolio" id="portfolio">
     <div class="portfolio__header fade-up">
       <span class="eyebrow">Portfolio</span>
-      <h2 class="portfolio__title">Gallery</h2>
+      <h2 class="portfolio__title" data-i18n="gallery.title">Gallery</h2>
     </div>
     <div class="gallery">
       <figure class="gallery-item" data-src="images/ml-ireland-couple.jpg" data-alt="Couple on the cliffs of Northern Ireland">
@@ -140,21 +134,21 @@
       <div class="about__photo gallery-item"
            data-src="images/ml-colosseo-bw.jpg" data-alt="M & L — Colosseum, Rome">
         <img src="images/ml-colosseo-bw.jpg" alt="M & L at the Colosseum in Rome" style="object-position: center 75%;">
-        <div class="gallery-item__label">Colosseum · Rome</div>
+        <div class="gallery-item__label" data-i18n="about.label">Colosseum · Rome</div>
       </div>
 
       <div class="about__inner fade-up">
-        <span class="eyebrow">About us</span>
-        <h2 class="about__name">We are Matteo&nbsp;&amp;&nbsp;Letizia</h2>
-        <p class="about__lead">A married couple, together in life and behind the lens.</p>
+        <span class="eyebrow" data-i18n="about.eyebrow">About us</span>
+        <h2 class="about__name" data-i18n="about.name">We are Matteo&nbsp;&amp;&nbsp;Letizia</h2>
+        <p class="about__lead" data-i18n="about.lead">A married couple, together in life and behind the lens.</p>
         <div class="about__rule"></div>
-        <p class="about__text">
+        <p class="about__text" data-i18n="about.text1">
           Our purpose is to tell each couple's story, preserving the small, intimate moments that make their love unique!
         </p>
-        <p class="about__text">
+        <p class="about__text" data-i18n="about.text2">
           We don't see ourselves just as photographers, but as a couple like you. We've been through it too: we understand the emotions, the excitement and the little moments of your wedding day, so we're here to capture them with heart and soul.
         </p>
-        <a href="#contact" class="btn btn--dark">Work with us</a>
+        <a href="#contact" class="btn btn--dark" data-i18n="about.cta">Work with us</a>
       </div>
 
     </div>
@@ -164,30 +158,30 @@
   <section class="services" id="services">
     <div class="services__container">
       <div class="services__header fade-up">
-        <span class="eyebrow eyebrow--light">What we offer</span>
-        <h2 class="services__title">Services</h2>
+        <span class="eyebrow eyebrow--light" data-i18n="services.eyebrow">What we offer</span>
+        <h2 class="services__title" data-i18n="services.title">Services</h2>
       </div>
       <div class="services__grid">
 
         <div class="service-card fade-up">
           <span class="service-card__num">01</span>
-          <h3 class="service-card__name">Weddings</h3>
-          <p class="service-card__desc">Full coverage of your special day. From getting ready to the reception: authentic storytelling and fine art portraits, following the natural light.</p>
-          <div class="service-card__tag">Full day &middot; Ceremony &amp; Reception</div>
+          <h3 class="service-card__name" data-i18n="s1.name">Weddings</h3>
+          <p class="service-card__desc" data-i18n="s1.desc">Your whole day, from getting ready to the last dance — told naturally.</p>
+          <div class="service-card__tag" data-i18n="s1.tag">Full day &middot; Ceremony &amp; Reception</div>
         </div>
 
         <div class="service-card fade-up" style="transition-delay:.08s">
           <span class="service-card__num">02</span>
           <h3 class="service-card__name">Elopement</h3>
-          <p class="service-card__desc">Just the two of you, an extraordinary location, no ceremony in between. An elopement is the purest form of marriage — and we tell it with all the care it deserves.</p>
-          <div class="service-card__tag">From 4h &middot; Location of your choice</div>
+          <p class="service-card__desc" data-i18n="s2.desc">Just the two of you and a place you love. Intimate, simple, unforgettable.</p>
+          <div class="service-card__tag" data-i18n="s2.tag">From 4h &middot; Location of your choice</div>
         </div>
 
         <div class="service-card fade-up" style="transition-delay:.16s">
           <span class="service-card__num">03</span>
           <h3 class="service-card__name">Engagement</h3>
-          <p class="service-card__desc">Proposals, engagement sessions, anniversaries. A love story told before the big day, in a place that means something to you.</p>
-          <div class="service-card__tag">From 2h &middot; Outdoor / Indoor</div>
+          <p class="service-card__desc" data-i18n="s3.desc">Proposals, engagements and anniversaries — your story before the big day.</p>
+          <div class="service-card__tag" data-i18n="s3.tag">From 2h &middot; Outdoor / Indoor</div>
         </div>
 
       </div>
@@ -197,23 +191,23 @@
   <!-- ═══ FAQ ═══ -->
   <section class="faq" id="faq">
     <div class="faq__inner">
-      <h2 class="faq__title fade-up">Frequently Asked Questions</h2>
+      <h2 class="faq__title fade-up" data-i18n="faq.title">Frequently Asked Questions</h2>
       <div class="faq__list">
         <details class="faq__item">
-          <summary class="faq__q">What if we don&#39;t know how to pose?</summary>
-          <p class="faq__a">Don't worry! We'll be there to guide you throughout the session, suggesting different poses and giving you directions. You won't have to stress about what to do or how to pose. Just relax, enjoy the moment and be yourselves, we'll take care of the rest.</p>
+          <summary class="faq__q" data-i18n="faq.q1">What if we don&#39;t know how to pose?</summary>
+          <p class="faq__a" data-i18n="faq.a1">Don't worry! We'll be there to guide you throughout the session, suggesting different poses and giving you directions. You won't have to stress about what to do or how to pose. Just relax, enjoy the moment and be yourselves, we'll take care of the rest.</p>
         </details>
         <details class="faq__item">
-          <summary class="faq__q">Are the travel expenses included in your packages?</summary>
-          <p class="faq__a">Travel expenses are calculated separately depending on the wedding location and the travel arrangements required.</p>
+          <summary class="faq__q" data-i18n="faq.q2">Are the travel expenses included in your packages?</summary>
+          <p class="faq__a" data-i18n="faq.a2">Travel expenses are calculated separately depending on the wedding location and the travel arrangements required.</p>
         </details>
         <details class="faq__item">
-          <summary class="faq__q">What if we are unable to find enough time for couple photos on our wedding day?</summary>
-          <p class="faq__a">Wedding days can be busy and you may want to spend as much time as possible with your loved ones. That's why we also offer after-wedding sessions, giving you the chance to enjoy a relaxed photo session in your wedding attire, without the time constraints of the wedding day.</p>
+          <summary class="faq__q" data-i18n="faq.q3">What if we are unable to find enough time for couple photos on our wedding day?</summary>
+          <p class="faq__a" data-i18n="faq.a3">Wedding days can be busy and you may want to spend as much time as possible with your loved ones. That's why we also offer after-wedding sessions, giving you the chance to enjoy a relaxed photo session in your wedding attire, without the time constraints of the wedding day.</p>
         </details>
         <details class="faq__item">
-          <summary class="faq__q">Can we share our ideas and inspiration with you before the wedding?</summary>
-          <p class="faq__a">Absolutely! We're Pinterest lovers, so we would love to see all your ideas, moodboards and inspirations… feel free to share them with us! We love getting to know your vision and finding ways to bring it to life while keeping our own creative style.</p>
+          <summary class="faq__q" data-i18n="faq.q4">Can we share our ideas and inspiration with you before the wedding?</summary>
+          <p class="faq__a" data-i18n="faq.a4">Absolutely! We're Pinterest lovers, so we would love to see all your ideas, moodboards and inspirations… feel free to share them with us! We love getting to know your vision and finding ways to bring it to life while keeping our own creative style.</p>
         </details>
       </div>
     </div>
@@ -226,14 +220,14 @@
       <div class="contact__veil"></div>
     </div>
     <div class="contact__inner fade-up">
-      <span class="eyebrow eyebrow--light">Let's begin</span>
-      <h2 class="contact__title">Tell us<br><em>your story</em></h2>
-      <p class="contact__sub">You have a date, a location, a dream. Write to us — we'll reply within 24 hours with availability and a quote.</p>
+      <span class="eyebrow eyebrow--light" data-i18n="contact.eyebrow">Let's begin</span>
+      <h2 class="contact__title" data-i18n="contact.title">Tell us<br><em>your story</em></h2>
+      <p class="contact__sub" data-i18n="contact.sub">Share your date and location — we'll reply within 24 hours.</p>
 
       <form class="contact__form" id="contactForm" novalidate>
         <div class="form-row">
           <div class="form-group">
-            <input type="text" name="name" placeholder="Your name" required autocomplete="name">
+            <input type="text" name="name" placeholder="Your name" data-i18n-placeholder="form.name" required autocomplete="name">
           </div>
           <div class="form-group">
             <input type="email" name="email" placeholder="Email" required autocomplete="email">
@@ -242,25 +236,25 @@
         <div class="form-row">
           <div class="form-group">
             <select name="service">
-              <option value="" disabled selected>Type of service</option>
-              <option>Wedding</option>
-              <option>Elopement</option>
-              <option>Engagement</option>
-              <option>Other</option>
+              <option value="" disabled selected data-i18n="form.service">Type of service</option>
+              <option value="Wedding" data-i18n="form.wedding">Wedding</option>
+              <option value="Elopement">Elopement</option>
+              <option value="Engagement">Engagement</option>
+              <option value="Other" data-i18n="form.other">Other</option>
             </select>
           </div>
           <div class="form-group">
-            <input type="text" name="date" placeholder="Preferred date (dd/mm/yyyy)">
+            <input type="text" name="date" placeholder="Preferred date (dd/mm/yyyy)" data-i18n-placeholder="form.date">
           </div>
         </div>
         <div class="form-group">
           <input type="text" name="location" placeholder="Location">
         </div>
         <div class="form-group">
-          <textarea name="message" placeholder="Tell us your story..." rows="4"></textarea>
+          <textarea name="message" placeholder="Tell us your story..." data-i18n-placeholder="form.message" rows="4"></textarea>
         </div>
-        <button type="submit" class="btn btn--accent">Send message</button>
-        <p class="form-success" id="formSuccess" aria-live="polite">Thank you! We'll get back to you within 24 hours.</p>
+        <button type="submit" class="btn btn--accent" data-i18n="form.send">Send message</button>
+        <p class="form-success" id="formSuccess" aria-live="polite" data-i18n="form.success">Thank you! We'll get back to you within 24 hours.</p>
       </form>
 
       <div class="contact__ig">
@@ -281,16 +275,16 @@
     <div class="footer__inner">
       <div class="footer__brand">
         <span class="footer__script">Ethereall Frames</span>
-        <span class="footer__byline">Fine Art Wedding Photography</span>
+        <span class="footer__byline" data-i18n="hero.eyebrow">Wedding Photography</span>
       </div>
       <nav class="footer__nav" aria-label="Footer navigation">
         <a href="#portfolio">Portfolio</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
         <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
+        <a href="#contact" data-i18n="footer.contact">Contact</a>
       </nav>
-      <p class="footer__copy">&copy; 2026 Ethereall Frames &middot; All rights reserved</p>
+      <p class="footer__copy" data-i18n="footer.copy">&copy; 2026 Ethereall Frames &middot; All rights reserved</p>
     </div>
   </footer>
 
@@ -304,6 +298,7 @@
     <button class="lightbox__next" id="lbNext" aria-label="Next photo">&#8250;</button>
   </div>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
